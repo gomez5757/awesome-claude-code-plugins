@@ -385,6 +385,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [Onepilot](https://onepilotapp.com) — iOS app to SSH into remote servers and run Claude Code from your phone
 
 ### Knowledge Management
+- [certeza](https://github.com/gomez5757/certeza) — Local-first, abstention-first project memory for Claude Code (Markdown + append-only JSONL + SQLite FTS5, 0 mandatory dependencies, SessionStart/PreCompact/PostToolUse hooks, PreToolUse safety locks, and 221-token stdio MCP server).
 - [bedrock](./plugins/bedrock)
 
 ## External Marketplaces
